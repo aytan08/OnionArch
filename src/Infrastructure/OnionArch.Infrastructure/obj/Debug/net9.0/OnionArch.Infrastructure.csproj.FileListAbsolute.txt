@@ -1,0 +1,12 @@
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\bin\Debug\net9.0\OnionArch.Infrastructure.deps.json
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\bin\Debug\net9.0\OnionArch.Infrastructure.dll
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\bin\Debug\net9.0\OnionArch.Infrastructure.pdb
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.sourcelink.json
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.dll
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\refint\OnionArch.Infrastructure.dll
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\OnionArch.Infrastructure.pdb
+C:\Users\ASUS\Desktop\OnionArch\OnionArch\src\Infrastructure\OnionArch.Infrastructure\obj\Debug\net9.0\ref\OnionArch.Infrastructure.dll

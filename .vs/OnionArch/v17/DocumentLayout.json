@@ -3,60 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3400971-7D60-43D5-B20C-6F9E36D2309D}|src\\Presentation\\OnionArch.WebAPI\\OnionArch.WebAPI.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\presentation\\onionarch.webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3400971-7D60-43D5-B20C-6F9E36D2309D}|src\\Presentation\\OnionArch.WebAPI\\OnionArch.WebAPI.csproj|solutionrelative:src\\presentation\\onionarch.webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3400971-7D60-43D5-B20C-6F9E36D2309D}|src\\Presentation\\OnionArch.WebAPI\\OnionArch.WebAPI.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\presentation\\onionarch.webapi\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3400971-7D60-43D5-B20C-6F9E36D2309D}|src\\Presentation\\OnionArch.WebAPI\\OnionArch.WebAPI.csproj|solutionrelative:src\\presentation\\onionarch.webapi\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F3400971-7D60-43D5-B20C-6F9E36D2309D}|src\\Presentation\\OnionArch.WebAPI\\OnionArch.WebAPI.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\presentation\\onionarch.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3400971-7D60-43D5-B20C-6F9E36D2309D}|src\\Presentation\\OnionArch.WebAPI\\OnionArch.WebAPI.csproj|solutionrelative:src\\presentation\\onionarch.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EEF63C4-6141-4412-B09E-7566CD488D3C}|src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\infrastructure\\onionarch.persistance\\onionarch.persistance.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{2EEF63C4-6141-4412-B09E-7566CD488D3C}|src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj|solutionrelative:src\\infrastructure\\onionarch.persistance\\onionarch.persistance.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EEF63C4-6141-4412-B09E-7566CD488D3C}|src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\infrastructure\\onionarch.persistance\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EEF63C4-6141-4412-B09E-7566CD488D3C}|src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj|solutionrelative:src\\infrastructure\\onionarch.persistance\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.application\\services\\concretes\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|solutionrelative:src\\core\\onionarch.application\\services\\concretes\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2EEF63C4-6141-4412-B09E-7566CD488D3C}|src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\infrastructure\\onionarch.persistance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EEF63C4-6141-4412-B09E-7566CD488D3C}|src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj|solutionrelative:src\\infrastructure\\onionarch.persistance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|solutionrelative:src\\core\\onionarch.application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|solutionrelative:src\\core\\onionarch.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|solutionrelative:src\\core\\onionarch.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.application\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|solutionrelative:src\\core\\onionarch.application\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.application\\dtos\\category\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|solutionrelative:src\\core\\onionarch.application\\dtos\\category\\categoryreturndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.application\\dtos\\category\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C15CE3E7-C945-4B1A-B562-D9C0DD2BD7A9}|src\\Core\\OnionArch.Application\\OnionArch.Application.csproj|solutionrelative:src\\core\\onionarch.application\\dtos\\category\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.domain\\enums\\productstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|solutionrelative:src\\core\\onionarch.domain\\enums\\productstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|c:\\users\\asus\\desktop\\onionarch\\onionarch\\src\\core\\onionarch.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE772080-C9B9-4A9B-B388-5C7938AFD778}|src\\Core\\OnionArch.Domain\\OnionArch.Domain.csproj|solutionrelative:src\\core\\onionarch.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -76,167 +28,23 @@
               "RelativeDocumentMoniker": "src\\Presentation\\OnionArch.WebAPI\\Program.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Presentation\\OnionArch.WebAPI\\Program.cs",
               "RelativeToolTip": "src\\Presentation\\OnionArch.WebAPI\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T23:25:30.584Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Presentation\\OnionArch.WebAPI\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "src\\Presentation\\OnionArch.WebAPI\\Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Presentation\\OnionArch.WebAPI\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "src\\Presentation\\OnionArch.WebAPI\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-07T00:34:30.805Z",
+              "WhenOpened": "2026-01-12T00:27:10.762Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ServiceRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Infrastructure\\OnionArch.Persistance\\ServiceRegistration.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\OnionArch.Persistance\\ServiceRegistration.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Infrastructure\\OnionArch.Persistance\\ServiceRegistration.cs",
-              "RelativeToolTip": "src\\Infrastructure\\OnionArch.Persistance\\ServiceRegistration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Presentation\\OnionArch.WebAPI\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\OnionArch.WebAPI\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Presentation\\OnionArch.WebAPI\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "src\\Presentation\\OnionArch.WebAPI\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBUAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T22:33:43.008Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OnionArch.Persistance.csproj",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj",
-              "RelativeToolTip": "src\\Infrastructure\\OnionArch.Persistance\\OnionArch.Persistance.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-06T22:33:19.351Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Services\\Concretes\\CategoryService.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Application\\Services\\Concretes\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Services\\Concretes\\CategoryService.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Application\\Services\\Concretes\\CategoryService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T21:27:40.308Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Infrastructure\\OnionArch.Persistance\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\OnionArch.Persistance\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Infrastructure\\OnionArch.Persistance\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "src\\Infrastructure\\OnionArch.Persistance\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T22:12:10.256Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Interfaces\\IApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Application\\Interfaces\\IApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Interfaces\\IApplicationDbContext.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Application\\Interfaces\\IApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T21:31:45.187Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ICategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Services\\Interfaces\\ICategoryService.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Application\\Services\\Interfaces\\ICategoryService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Services\\Interfaces\\ICategoryService.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Application\\Services\\Interfaces\\ICategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T21:14:35.838Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Entities\\Product.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Domain\\Entities\\Product.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Entities\\Product.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Domain\\Entities\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T21:04:03.466Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Entities\\Category.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Domain\\Entities\\Category.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Entities\\Category.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Domain\\Entities\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T21:01:37.698Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ProductStatus.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Enums\\ProductStatus.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Domain\\Enums\\ProductStatus.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Enums\\ProductStatus.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Domain\\Enums\\ProductStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T21:08:27.178Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CategoryCreateDto.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryCreateDto.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryCreateDto.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryCreateDto.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryCreateDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T13:36:31.407Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CategoryReturnDto.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryReturnDto.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryReturnDto.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryReturnDto.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Application\\Dtos\\Category\\CategoryReturnDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T13:37:10.122Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Entities\\Common\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "src\\Core\\OnionArch.Domain\\Entities\\Common\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\OnionArch\\OnionArch\\src\\Core\\OnionArch.Domain\\Entities\\Common\\BaseEntity.cs",
-              "RelativeToolTip": "src\\Core\\OnionArch.Domain\\Entities\\Common\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T20:57:28.503Z"
+              "WhenOpened": "2026-01-12T00:18:23.332Z",
+              "EditorCaption": ""
             }
           ]
         }
